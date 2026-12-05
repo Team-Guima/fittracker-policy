@@ -36,7 +36,7 @@
 
     <article id="pt-br" lang="pt-BR">
     <h2>Política de privacidade — Diário Team Guima</h2>
-    <p class="updated">Última atualização: 20 de novembro de 2026</p>
+    <p class="updated">Versão 1.6. Data de vigência: 5 de dezembro de 2026.</p>
       <p>O Diário Team Guima (<code>com.teamguima.fittracker</code>) é um app da Team Guima, publicado por Rafael Rabelo, pessoa física, para acompanhar hábitos: água, treinos, dieta, refeições livres, contadores criados por você e passos. Ele também tem vídeos da Team Guima.</p>
       <p>O app se chamava FitTracker.</p>
     <section id="pt-1">
@@ -56,11 +56,11 @@
       <ul>
         <li><strong>O que o app lê:</strong> só a contagem de passos por dia, contada pelo próprio celular. O app não lê localização, GPS, distância nem calorias.</li>
         <li><strong>Como:</strong> no Android, pela Recording API do Google Play services, com a permissão “Atividade física” (<code>ACTIVITY_RECOGNITION</code>). No iPhone, pelo Core Motion da Apple (Movimento e Preparo Físico), com a permissão “Movimento e Preparo Físico”. O app só pede a permissão depois que você toca em “Ativar passos” e vê uma explicação.</li>
-        <li><strong>Para quê:</strong> só para mostrar no app seus passos de hoje, sua meta diária e os últimos 7 dias.</li>
+        <li><strong>Para quê:</strong> só para mostrar no app seus passos de hoje, sua meta diária, os últimos 7 dias e o Histórico de 30 dias, e no relatório que você copia (seção 6).</li>
         <li><strong>Quando:</strong> o celular conta os passos em segundo plano (no Android, o Google Play services, depois que você ativa; no iPhone, o próprio sistema). O app só lê esses números quando está aberto: os de até 10 dias atrás no Android e até 7 dias no iPhone.</li>
         <li><strong>Onde ficam:</strong> no aparelho, num banco de dados do app separado dos seus outros registros. O app guarda os passos de cada dia por até 90 dias e depois apaga sozinho; antes disso, você pode apagar quando quiser (veja abaixo). A Recording API funciona sem conta Google e guarda os dados no aparelho.</li>
         <li><strong>Backup:</strong> os passos entram no arquivo de backup que você salva em Configurações › Backup e dados, como os outros registros. Eles não entram no backup automático do sistema: no Android, nenhum dado do app entra; no iPhone, o app tira os passos do backup do iCloud e do computador, mesmo que o resto dos seus registros entre (seção 5).</li>
-        <li><strong>Não são enviados</strong> para a Team Guima, para o YouTube nem para anunciantes, e não entram no relatório para IA (seção 6).</li>
+        <li><strong>Não são enviados</strong> para a Team Guima, para o YouTube nem para anunciantes. Só entram no relatório para IA se você copiar o histórico e colar (seção 6).</li>
         <li><strong>É opcional:</strong> o resto do app funciona sem os passos.</li>
         <li><strong>Ocultar o card</strong> (no ⋮ do card ou em Configurações › Tela inicial › Mostrar card de passos) faz o app parar de ler os passos, mas <strong>não tira a permissão</strong>. O celular pode continuar contando. Se você mostrar o card de novo, o app pode ler os passos dos últimos dias que o celular contou nesse tempo.</li>
         <li><strong>Para tirar a permissão:</strong> no Android, em Configurações do celular › Apps › Diário Team Guima › Permissões › Atividade física. No iPhone, em Ajustes › Privacidade e Segurança › Movimento e Preparo Físico. Tirar a permissão interrompe a leitura, mas não apaga os passos que já estão no app. No Android, o app não cancela a gravação no Google Play services quando você tira a permissão; para isso, use Apagar todos os dados.</li>
@@ -79,7 +79,7 @@
     <section id="pt-6">
       <h3>6. Analisar com IA (opcional, iniciado por você).</h3>
       <ul>
-        <li>No Histórico de 30 dias, você pode exportar um relatório com seus últimos 30 dias: totais e detalhe por dia de treino, dieta, água, contadores e o texto que você escreveu nas refeições livres.</li>
+        <li>No Histórico de 30 dias, você pode exportar um relatório com seus últimos 30 dias: totais e detalhe por dia de treino, dieta, água, passos, contadores e o texto que você escreveu nas refeições livres.</li>
         <li>Antes de copiar, o app pede sua confirmação. Ao confirmar, o relatório e um pedido de análise (prompt) vão para a <strong>área de transferência</strong> do seu aparelho.</li>
         <li>Depois, você pode escolher ChatGPT, Gemini ou Grok. Antes de abrir qualquer um, o app mostra outro aviso explicando que, ao colar o relatório no serviço escolhido, seus dados de saúde serão compartilhados com ele, conforme a política de privacidade desse serviço. Você pode tocar em "Cancelar" ou fechar a tela com "Só copiar", sem abrir nenhuma IA.</li>
         <li>O relatório <strong>nunca vai no link</strong>. Os links do ChatGPT e do Grok levam só um pedido genérico, sem seus dados. O Gemini abre sem nenhum texto no link. Seus dados só chegam ao serviço se <strong>você</strong> colar e enviar.</li>
@@ -146,7 +146,7 @@
 
     <article lang="en">
     <h2 id="en">Privacy policy — Team Guima Journal</h2>
-    <p class="updated">Last updated: November 20, 2026</p>
+    <p class="updated">Version 1.6. Effective date: December 5, 2026.</p>
       <p>Team Guima Journal (<code>com.teamguima.fittracker</code>) is a Team Guima app, published by Rafael Rabelo as an individual, for tracking habits: water, workouts, diet, flex meals, trackers you create and steps. It also has Team Guima videos.</p>
       <p>The app was formerly called FitTracker.</p>
     <section id="en-1">
@@ -166,11 +166,11 @@
       <ul>
         <li><strong>What the app reads:</strong> only your daily step count, counted by your phone. The app does not read location, GPS, distance or calories.</li>
         <li><strong>How:</strong> on Android, through Google Play services' Recording API, with the “Physical activity” permission (<code>ACTIVITY_RECOGNITION</code>). On iPhone, through Apple's Core Motion (Motion &amp; Fitness), with the “Motion &amp; Fitness” permission. The app only asks for permission after you tap “Turn On Steps” and see an explanation.</li>
-        <li><strong>What for:</strong> only to show your steps today, your daily goal and the last 7 days in the app.</li>
+        <li><strong>What for:</strong> only to show your steps today, your daily goal, the last 7 days and the 30-day history in the app, and in the report you copy (section 6).</li>
         <li><strong>When:</strong> your phone counts steps in the background (on Android, Google Play services, after you turn it on; on iPhone, the system itself). The app only reads these numbers while it's open: up to the last 10 days on Android and 7 days on iPhone.</li>
         <li><strong>Where they're stored:</strong> on your device, in a separate app database from your other records. The app keeps each day's steps for up to 90 days and then deletes them automatically; you can delete them sooner at any time (see below). The Recording API works without a Google account and stores data on the device.</li>
         <li><strong>Backup:</strong> steps are included in the backup file you save in Settings › Backup &amp; Data, like your other records. They're not included in the system's automatic backup: on Android, none of the app's data is; on iPhone, the app excludes your steps from iCloud and computer backups, even if the rest of your records are included (section 5).</li>
-        <li><strong>They're not sent</strong> to Team Guima, to YouTube or to advertisers, and they're not included in the AI report (section 6).</li>
+        <li><strong>They're not sent</strong> to Team Guima, to YouTube or to advertisers. They're only included in the AI report if you copy the history and paste it (section 6).</li>
         <li><strong>It's optional:</strong> the rest of the app works without steps.</li>
         <li><strong>Hiding the card</strong> (in the card's ⋮ menu or in Settings › Home Screen › Show Steps Card) stops the app from reading your steps, but <strong>does not remove the permission</strong>. Your phone may keep counting. If you show the card again, the app may read the steps your phone counted in recent days.</li>
         <li><strong>To remove the permission:</strong> on Android, go to your phone's Settings › Apps › Team Guima Journal › Permissions › Physical activity. On iPhone, go to Settings › Privacy &amp; Security › Motion &amp; Fitness. Removing the permission stops reading, but doesn't delete the steps already in the app. On Android, the app doesn't cancel recording in Google Play services when you remove the permission; to do that, use Delete All Data.</li>
@@ -189,7 +189,7 @@
     <section id="en-6">
       <h3>6. Analyze with AI (optional, started by you).</h3>
       <ul>
-        <li>From the 30-day history, you can export a report of your last 30 days: totals and a day-by-day breakdown of workouts, diet, water, trackers and the text you entered for flex meals.</li>
+        <li>From the 30-day history, you can export a report of your last 30 days: totals and a day-by-day breakdown of workouts, diet, water, steps, trackers and the text you entered for flex meals.</li>
         <li>The app asks you to confirm before copying. Once you confirm, the report and an analysis request (prompt) are copied to your device <strong>clipboard</strong>.</li>
         <li>You can then pick ChatGPT, Gemini or Grok. Before opening any of them, the app shows a second notice explaining that when you paste the report into the chosen service, your health data will be shared with it, subject to that service's privacy policy. You can tap "Cancel", or close the screen with "Copy only" without opening any AI.</li>
         <li>The report <strong>never goes in the link</strong>. ChatGPT and Grok links carry only a generic request, with none of your data. Gemini opens with no text in the link. Your data only reaches the service if <strong>you</strong> paste and send it.</li>
