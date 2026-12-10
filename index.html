@@ -36,7 +36,7 @@
 
     <article id="pt-br" lang="pt-BR">
     <h2>Política de privacidade — Diário Team Guima</h2>
-    <p class="updated">Versão 1.6. Data de vigência: 5 de dezembro de 2026.</p>
+    <p class="updated">Versão 1.7. Data de vigência: TODO(Rafael).</p>
       <p>O Diário Team Guima (<code>com.teamguima.fittracker</code>) é um app da Team Guima, publicado por Rafael Rabelo, pessoa física, para acompanhar hábitos: água, treinos, dieta, refeições livres, contadores criados por você e passos. Ele também tem vídeos da Team Guima.</p>
       <p>O app se chamava FitTracker.</p>
     <section id="pt-1">
@@ -56,11 +56,11 @@
       <ul>
         <li><strong>O que o app lê:</strong> só a contagem de passos por dia, contada pelo próprio celular. O app não lê localização, GPS, distância nem calorias.</li>
         <li><strong>Como:</strong> no Android, pela Recording API do Google Play services, com a permissão “Atividade física” (<code>ACTIVITY_RECOGNITION</code>). No iPhone, pelo Core Motion da Apple (Movimento e Preparo Físico), com a permissão “Movimento e Preparo Físico”. O app só pede a permissão depois que você toca em “Ativar passos” e vê uma explicação.</li>
-        <li><strong>Para quê:</strong> só para mostrar no app seus passos de hoje, sua meta diária, os últimos 7 dias e o Histórico de 30 dias, e no relatório que você copia (seção 6).</li>
+        <li><strong>Para quê:</strong> só para mostrar no app seus passos de hoje, sua meta diária, os últimos 7 dias e o Histórico, e nos relatórios e arquivos que você copia ou compartilha (seções 6 e 6A).</li>
         <li><strong>Quando:</strong> o celular conta os passos em segundo plano (no Android, o Google Play services, depois que você ativa; no iPhone, o próprio sistema). O app só lê esses números quando está aberto: os de até 10 dias atrás no Android e até 7 dias no iPhone.</li>
         <li><strong>Onde ficam:</strong> no aparelho, num banco de dados do app separado dos seus outros registros. O app guarda os passos de cada dia por até 90 dias e depois apaga sozinho; antes disso, você pode apagar quando quiser (veja abaixo). A Recording API funciona sem conta Google e guarda os dados no aparelho.</li>
         <li><strong>Backup:</strong> os passos entram no arquivo de backup que você salva em Configurações › Backup e dados, como os outros registros. Eles não entram no backup automático do sistema: no Android, nenhum dado do app entra; no iPhone, o app tira os passos do backup do iCloud e do computador, mesmo que o resto dos seus registros entre (seção 5).</li>
-        <li><strong>Não são enviados</strong> para a Team Guima, para o YouTube nem para anunciantes. Só entram no relatório para IA se você copiar o histórico e colar (seção 6).</li>
+        <li><strong>Não são enviados</strong> para a Team Guima, para o YouTube nem para anunciantes. Só saem do aparelho se você decidir: ao salvar um backup (seção 5), ao copiar o histórico e colar (seção 6) ou ao compartilhar um arquivo com um profissional (seção 6A).</li>
         <li><strong>É opcional:</strong> o resto do app funciona sem os passos.</li>
         <li><strong>Ocultar o card</strong> (no ⋮ do card ou em Configurações › Tela inicial › Mostrar card de passos) faz o app parar de ler os passos, mas <strong>não tira a permissão</strong>. O celular pode continuar contando. Se você mostrar o card de novo, o app pode ler os passos dos últimos dias que o celular contou nesse tempo.</li>
         <li><strong>Para tirar a permissão:</strong> no Android, em Configurações do celular › Apps › Diário Team Guima › Permissões › Atividade física. No iPhone, em Ajustes › Privacidade e Segurança › Movimento e Preparo Físico. Tirar a permissão interrompe a leitura, mas não apaga os passos que já estão no app. No Android, o app não cancela a gravação no Google Play services quando você tira a permissão; para isso, use Apagar todos os dados.</li>
@@ -79,7 +79,7 @@
     <section id="pt-6">
       <h3>6. Analisar com IA (opcional, iniciado por você).</h3>
       <ul>
-        <li>No Histórico de 30 dias, você pode exportar um relatório com seus últimos 30 dias: totais e detalhe por dia de treino, dieta, água, passos, contadores e o texto que você escreveu nas refeições livres.</li>
+        <li>No Histórico, no ícone de exportar, a opção “Copiar para uma IA” exporta um relatório com seus últimos 30 dias: totais e detalhe por dia de treino, dieta, água, passos, contadores e o texto que você escreveu nas refeições livres.</li>
         <li>Antes de copiar, o app pede sua confirmação. Ao confirmar, o relatório e um pedido de análise (prompt) vão para a <strong>área de transferência</strong> do seu aparelho.</li>
         <li>Depois, você pode escolher ChatGPT, Gemini ou Grok. Antes de abrir qualquer um, o app mostra outro aviso explicando que, ao colar o relatório no serviço escolhido, seus dados de saúde serão compartilhados com ele, conforme a política de privacidade desse serviço. Você pode tocar em "Cancelar" ou fechar a tela com "Só copiar", sem abrir nenhuma IA.</li>
         <li>O relatório <strong>nunca vai no link</strong>. Os links do ChatGPT e do Grok levam só um pedido genérico, sem seus dados. O Gemini abre sem nenhum texto no link. Seus dados só chegam ao serviço se <strong>você</strong> colar e enviar.</li>
@@ -93,6 +93,18 @@
         <li>A Team Guima não recebe esses dados. O histórico do navegador, os registros desses serviços e a área de transferência ficam fora do nosso controle. Outros apps podem ler a área de transferência; se quiser, limpe-a depois de usar.</li>
         <li>O pedido e o relatório saem no idioma em que o app está (português ou inglês).</li>
         <li>Esses serviços têm idade mínima e termos próprios.</li>
+      </ul>
+    </section>
+    <section id="pt-6A">
+      <h3>6A. Compartilhar com profissional (opcional, iniciado por você).</h3>
+      <ul>
+        <li>No Histórico, no ícone de exportar, você pode gerar um arquivo (PDF ou texto) com o seu histórico e enviá-lo a quem você escolher, por exemplo a quem acompanha seus treinos ou sua dieta.</li>
+        <li>Você escolhe se o arquivo leva só o resumo ou também cada dia, e o período (7 dias, 30 dias ou o mês). Conforme a escolha, o arquivo tem: treino, dieta, água, passos, contadores (com os nomes que você deu) e o texto que você escreveu nas refeições livres. Ele não leva seu nome nem outro dado que identifique você.</li>
+        <li>Antes de enviar, o app mostra a lista do que vai no arquivo e um aviso. O arquivo só é criado, e a folha de compartilhar do sistema só abre, depois que você toca em “Escolher com quem compartilhar”. É nessa folha que você escolhe o app e a pessoa.</li>
+        <li>Seu histórico é dado de saúde, e é sensível. O app só gera o arquivo com o seu consentimento específico e destacado, dado nesse toque, depois do aviso (LGPD, art. 11, I). Você pode cancelar antes do envio.</li>
+        <li>O arquivo é criado só no seu aparelho, não tem senha e fica numa pasta temporária do app apenas para ser entregue à folha de compartilhar; o app o apaga depois. A Team Guima não recebe o arquivo nem tem acesso a ele.</li>
+        <li>Depois do envio, o arquivo fica com quem o recebeu e com o app que você usou para enviar (por exemplo, e-mail, mensageiro ou nuvem), conforme as regras desses serviços. A Team Guima não controla nem consegue apagar ou recolher esse arquivo. Envie só para quem você escolher.</li>
+        <li>O arquivo traz o aviso de que são registros feitos por você no app, sem revisão de profissional, e que não é diagnóstico, avaliação nem orientação de saúde.</li>
       </ul>
     </section>
     <section id="pt-7">
@@ -120,7 +132,7 @@
     </section>
     <section id="pt-8">
       <h3>8. Saúde.</h3>
-      <p>O Diário Team Guima serve para acompanhar hábitos. Ele não faz diagnóstico nem tratamento e não substitui um profissional de saúde. As respostas das IAs de terceiros não são revisadas pela Team Guima.</p>
+      <p>O Diário Team Guima serve para acompanhar hábitos. Ele não faz diagnóstico nem tratamento e não substitui um profissional de saúde. As respostas das IAs de terceiros não são revisadas pela Team Guima. O arquivo que você compartilha com um profissional tem só os seus registros: a Team Guima não faz avaliação nem orientação sobre eles.</p>
     </section>
     <section id="pt-9">
       <h3>9. Idade mínima.</h3>
@@ -128,7 +140,7 @@
     </section>
     <section id="pt-10">
       <h3>10. Seus direitos (LGPD).</h3>
-      <p>A Team Guima não tem dados seus para acessar, corrigir ou excluir. Para apagar seus registros e os passos guardados no app, use <strong>Configurações › Backup e dados › Apagar todos os dados</strong> ou desinstale o app. Para parar a leitura dos passos, tire a permissão nas configurações do celular (seção 4); os passos que já estão no app são apagados sozinhos depois de 90 dias, ou antes, com Apagar todos os dados ou desinstalando. Desinstalar também apaga os cookies e os dados que o player do YouTube guardou no aparelho. Ao remover um contador, ele some do app, do histórico e do relatório, mas os registros dele continuam no aparelho até você usar Apagar todos os dados ou desinstalar o app. Os dados que o YouTube recebeu ficam com o Google e seguem a <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidade do Google</a>. Os dados enviados ao YouTube quando você assiste a um vídeo no app dependem do seu consentimento, dado ao tocar em “Assistir aqui” (LGPD, art. 7º, I). Você pode retirar esse consentimento a qualquer momento: basta não tocar nos vídeos ou usar Configurações › Sobre › Mostrar de novo o aviso dos vídeos. O Google pode tratar esses dados fora do Brasil, conforme a política dele. A leitura dos passos depende do seu consentimento, dado ao tocar em “Ativar passos” e ao permitir no sistema (LGPD, art. 11, I); você pode retirá-lo a qualquer momento nas configurações do celular. Para exercer os direitos do art. 18 da LGPD ou tirar dúvidas, fale com o controlador pelo e-mail da seção 12. Para os dados que já estão com o Google, use as ferramentas indicadas na Política de Privacidade do Google.</p>
+      <p>A Team Guima não tem dados seus para acessar, corrigir ou excluir. Para apagar seus registros e os passos guardados no app, use <strong>Configurações › Backup e dados › Apagar todos os dados</strong> ou desinstale o app. Para parar a leitura dos passos, tire a permissão nas configurações do celular (seção 4); os passos que já estão no app são apagados sozinhos depois de 90 dias, ou antes, com Apagar todos os dados ou desinstalando. Desinstalar também apaga os cookies e os dados que o player do YouTube guardou no aparelho. Ao remover um contador, ele some do app, do histórico e do relatório, mas os registros dele continuam no aparelho até você usar Apagar todos os dados ou desinstalar o app. Os dados que o YouTube recebeu ficam com o Google e seguem a <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidade do Google</a>. Os dados enviados ao YouTube quando você assiste a um vídeo no app dependem do seu consentimento, dado ao tocar em “Assistir aqui” (LGPD, art. 7º, I). Você pode retirar esse consentimento a qualquer momento: basta não tocar nos vídeos ou usar Configurações › Sobre › Mostrar de novo o aviso dos vídeos. O Google pode tratar esses dados fora do Brasil, conforme a política dele. A leitura dos passos depende do seu consentimento, dado ao tocar em “Ativar passos” e ao permitir no sistema (LGPD, art. 11, I); você pode retirá-lo a qualquer momento nas configurações do celular. Para exercer os direitos do art. 18 da LGPD ou tirar dúvidas, fale com o controlador pelo e-mail da seção 12. Os arquivos que você compartilhou ficam com quem os recebeu: para pedir que apaguem, fale com essa pessoa ou com o serviço que você usou para enviar. Para os dados que já estão com o Google, use as ferramentas indicadas na Política de Privacidade do Google.</p>
     </section>
     <section id="pt-11">
       <h3>11. Mudanças.</h3>
@@ -146,7 +158,7 @@
 
     <article lang="en">
     <h2 id="en">Privacy policy — Team Guima Journal</h2>
-    <p class="updated">Version 1.6. Effective date: December 5, 2026.</p>
+    <p class="updated">Version 1.7. Effective date: TODO(Rafael).</p>
       <p>Team Guima Journal (<code>com.teamguima.fittracker</code>) is a Team Guima app, published by Rafael Rabelo as an individual, for tracking habits: water, workouts, diet, flex meals, trackers you create and steps. It also has Team Guima videos.</p>
       <p>The app was formerly called FitTracker.</p>
     <section id="en-1">
@@ -166,11 +178,11 @@
       <ul>
         <li><strong>What the app reads:</strong> only your daily step count, counted by your phone. The app does not read location, GPS, distance or calories.</li>
         <li><strong>How:</strong> on Android, through Google Play services' Recording API, with the “Physical activity” permission (<code>ACTIVITY_RECOGNITION</code>). On iPhone, through Apple's Core Motion (Motion &amp; Fitness), with the “Motion &amp; Fitness” permission. The app only asks for permission after you tap “Turn On Steps” and see an explanation.</li>
-        <li><strong>What for:</strong> only to show your steps today, your daily goal, the last 7 days and the 30-day history in the app, and in the report you copy (section 6).</li>
+        <li><strong>What for:</strong> only to show your steps today, your daily goal, the last 7 days and the History in the app, and in the reports and files you copy or share (sections 6 and 6A).</li>
         <li><strong>When:</strong> your phone counts steps in the background (on Android, Google Play services, after you turn it on; on iPhone, the system itself). The app only reads these numbers while it's open: up to the last 10 days on Android and 7 days on iPhone.</li>
         <li><strong>Where they're stored:</strong> on your device, in a separate app database from your other records. The app keeps each day's steps for up to 90 days and then deletes them automatically; you can delete them sooner at any time (see below). The Recording API works without a Google account and stores data on the device.</li>
         <li><strong>Backup:</strong> steps are included in the backup file you save in Settings › Backup &amp; Data, like your other records. They're not included in the system's automatic backup: on Android, none of the app's data is; on iPhone, the app excludes your steps from iCloud and computer backups, even if the rest of your records are included (section 5).</li>
-        <li><strong>They're not sent</strong> to Team Guima, to YouTube or to advertisers. They're only included in the AI report if you copy the history and paste it (section 6).</li>
+        <li><strong>They're not sent</strong> to Team Guima, to YouTube or to advertisers. They only leave your device if you decide: when you save a backup (section 5), copy the history and paste it (section 6) or share a file with a professional (section 6A).</li>
         <li><strong>It's optional:</strong> the rest of the app works without steps.</li>
         <li><strong>Hiding the card</strong> (in the card's ⋮ menu or in Settings › Home Screen › Show Steps Card) stops the app from reading your steps, but <strong>does not remove the permission</strong>. Your phone may keep counting. If you show the card again, the app may read the steps your phone counted in recent days.</li>
         <li><strong>To remove the permission:</strong> on Android, go to your phone's Settings › Apps › Team Guima Journal › Permissions › Physical activity. On iPhone, go to Settings › Privacy &amp; Security › Motion &amp; Fitness. Removing the permission stops reading, but doesn't delete the steps already in the app. On Android, the app doesn't cancel recording in Google Play services when you remove the permission; to do that, use Delete All Data.</li>
@@ -189,7 +201,7 @@
     <section id="en-6">
       <h3>6. Analyze with AI (optional, started by you).</h3>
       <ul>
-        <li>From the 30-day history, you can export a report of your last 30 days: totals and a day-by-day breakdown of workouts, diet, water, steps, trackers and the text you entered for flex meals.</li>
+        <li>In the History, under the export icon, the “Copy for an AI” option exports a report of your last 30 days: totals and a day-by-day breakdown of workouts, diet, water, steps, trackers and the text you entered for flex meals.</li>
         <li>The app asks you to confirm before copying. Once you confirm, the report and an analysis request (prompt) are copied to your device <strong>clipboard</strong>.</li>
         <li>You can then pick ChatGPT, Gemini or Grok. Before opening any of them, the app shows a second notice explaining that when you paste the report into the chosen service, your health data will be shared with it, subject to that service's privacy policy. You can tap "Cancel", or close the screen with "Copy only" without opening any AI.</li>
         <li>The report <strong>never goes in the link</strong>. ChatGPT and Grok links carry only a generic request, with none of your data. Gemini opens with no text in the link. Your data only reaches the service if <strong>you</strong> paste and send it.</li>
@@ -203,6 +215,18 @@
         <li>Team Guima does not receive this data. Browser history, those services' logs and the clipboard are outside our control. Other apps may be able to read the clipboard; you can clear it after use.</li>
         <li>The request and the report are written in the app's current language (English or Portuguese).</li>
         <li>These services have their own minimum age and terms.</li>
+      </ul>
+    </section>
+    <section id="en-6A">
+      <h3>6A. Share with a professional (optional, started by you).</h3>
+      <ul>
+        <li>In the History, under the export icon, you can create a file (PDF or text) with your history and send it to whoever you choose, for example whoever follows your workouts or diet.</li>
+        <li>You choose whether the file has only the summary or also each day, and the period (7 days, 30 days or the month). Depending on your choice, the file has: workouts, diet, water, steps, trackers (with the names you gave them) and the text you entered for flex meals. It does not include your name or any other data that identifies you.</li>
+        <li>Before sending, the app shows the list of what goes in the file and a warning. The file is only created, and the system share sheet only opens, after you tap “Choose who to share with”. In that sheet you choose the app and the person.</li>
+        <li>Your history is health data, and it is sensitive. The app only creates the file with your specific and prominent consent, given with that tap, after the warning (LGPD, art. 11, I). You can cancel before sending.</li>
+        <li>The file is created only on your device, has no password and sits in a temporary app folder only to be handed to the share sheet; the app deletes it afterwards. Team Guima does not receive the file or have access to it.</li>
+        <li>After sending, the file stays with whoever received it and with the app you used to send it (for example email, a messenger or cloud storage), under the rules of those services. Team Guima cannot control, delete or recall that file. Only send it to people you choose.</li>
+        <li>The file carries a note that these are entries you logged in the app, not reviewed by any professional, and that it is not a diagnosis, assessment or health advice.</li>
       </ul>
     </section>
     <section id="en-7">
@@ -230,7 +254,7 @@
     </section>
     <section id="en-8">
       <h3>8. Health.</h3>
-      <p>Team Guima Journal is for tracking habits. It does not diagnose or treat any condition and is not a substitute for a health professional. Third-party AI responses are not reviewed by Team Guima.</p>
+      <p>Team Guima Journal is for tracking habits. It does not diagnose or treat any condition and is not a substitute for a health professional. Third-party AI responses are not reviewed by Team Guima. The file you share with a professional has only your own entries: Team Guima does not assess them or give advice about them.</p>
     </section>
     <section id="en-9">
       <h3>9. Minimum age.</h3>
@@ -238,7 +262,7 @@
     </section>
     <section id="en-10">
       <h3>10. Your rights.</h3>
-      <p>Team Guima holds none of your data to access, correct or delete. To delete your records and the steps stored in the app, use <strong>Settings › Backup &amp; Data › Delete All Data</strong> or uninstall the app. To stop the app from reading steps, remove the permission in your phone's settings (section 4); steps already in the app are deleted automatically after 90 days, or sooner with Delete All Data or by uninstalling. Uninstalling also deletes the cookies and data the YouTube player stored on your device. When you remove a tracker, it disappears from the app, history and report, but its records stay on your device until you use Delete All Data or uninstall the app. Data YouTube has received is held by Google and is subject to the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Data sent to YouTube when you watch a video in the app relies on your consent, given when you tap “Watch Here” (LGPD, art. 7, I). You can withdraw it at any time: just don't tap the videos, or use Settings › About › Show the Video Notice Again. Google may process this data outside Brazil, under its own policy. Reading your steps relies on your consent, given when you tap “Turn On Steps” and allow it in the system (LGPD, art. 11, I); you can withdraw it at any time in your phone's settings. To exercise your rights under art. 18 of the LGPD or ask questions, contact the controller at the email in section 12. For data already held by Google, use the tools described in the Google Privacy Policy.</p>
+      <p>Team Guima holds none of your data to access, correct or delete. To delete your records and the steps stored in the app, use <strong>Settings › Backup &amp; Data › Delete All Data</strong> or uninstall the app. To stop the app from reading steps, remove the permission in your phone's settings (section 4); steps already in the app are deleted automatically after 90 days, or sooner with Delete All Data or by uninstalling. Uninstalling also deletes the cookies and data the YouTube player stored on your device. When you remove a tracker, it disappears from the app, history and report, but its records stay on your device until you use Delete All Data or uninstall the app. Data YouTube has received is held by Google and is subject to the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Data sent to YouTube when you watch a video in the app relies on your consent, given when you tap “Watch Here” (LGPD, art. 7, I). You can withdraw it at any time: just don't tap the videos, or use Settings › About › Show the Video Notice Again. Google may process this data outside Brazil, under its own policy. Reading your steps relies on your consent, given when you tap “Turn On Steps” and allow it in the system (LGPD, art. 11, I); you can withdraw it at any time in your phone's settings. To exercise your rights under art. 18 of the LGPD or ask questions, contact the controller at the email in section 12. Files you have shared stay with whoever received them: to ask for them to be deleted, contact that person or the service you used to send them. For data already held by Google, use the tools described in the Google Privacy Policy.</p>
     </section>
     <section id="en-11">
       <h3>11. Changes.</h3>
